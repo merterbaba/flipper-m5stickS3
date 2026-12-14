@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Flash Flipper — M5Stick S3 (Public)</title>
-  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js"></script>
+  <script type="module" src="https://unpkg.com"></script>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -105,7 +105,7 @@
 
       <p class="official" style="margin:4px 0 14px;padding:11px 13px;border:1px solid var(--accent);border-radius:9px;text-align:center;font-size:0.92rem">
         📢 <strong>Official updates &amp; community</strong> — join at
-        <a href="merterbaba sigma hahayt" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;text-decoration:none">nexoria.chat</a>
+        <a href="https://nexoria.chat" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;text-decoration:none">merterbaba sigma hahayt</a>
       </p>
 
       <div class="flash-row">
@@ -157,8 +157,6 @@
 
   <script>
     if (!('serial' in navigator)) document.body.classList.add('no-support');
-    // Always pull the newest manifest AND binary (defeat browser/CDN caching) and
-    // show which build this is, so nobody ever flashes a stale image.
     (async () => {
       const el = document.getElementById('lastbuild');
       try {
@@ -176,8 +174,7 @@
       }
     })();
 
-    // Shared flash/download counter (KV-backed, via the applab Worker). Best-effort.
-    const COUNTER_URL = 'https://applab-build-proxy.stonervpn.workers.dev/count';
+    const COUNTER_URL = 'https://workers.dev';
     (async () => {
       const c = document.getElementById('flash-count');
       if (!c) return;
